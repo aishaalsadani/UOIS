@@ -98,10 +98,10 @@ This project was built by a team of trainees in the ACUD AI & Data Analysis trai
 | Member | Contribution |
 |---|---|
 | **Aisha Alsadani** ([@aishaalsadani](https://github.com/aishaalsadani)) | City Map, UI styling, and the Government & Citizen Services and Environment pillars |
-| **Abdelrahman Gad** | UOIS AI Assistant, Citizen Portal with PII masking, Verification Engine (evidence analysis, decision rules and Random Forest model), and the Energy, Buildings & HVAC, Water and Waste pillars |
+| **Abdelrahman Gad** ([@AbdelGad0](https://github.com/AbdelGad0)) | UOIS AI Assistant, Citizen Portal with PII masking, Verification Engine (evidence analysis, decision rules and Random Forest model), and the Energy, Buildings & HVAC, Water and Waste pillars |
 | **Aisha & Abdelrahman (joint work)** | Executive Dashboard and system integration (connecting the models, APIs and dashboards into one platform) |
-| **Moamen** | BERT complaint classifier and Cost of Delay Engine |
-| **Ayat** | Complaints forecasting, 60-day simulator, and the Mobility & Traffic and Public Safety pillars |
+| **Moamen** ([@moamen-essmat](https://github.com/moamen-essmat)) | BERT complaint classifier and Cost of Delay Engine |
+| **Ayat** ([@ayatragab-ai](https://github.com/ayatragab-ai)) | Complaints forecasting, 60-day simulator, and the Mobility & Traffic and Public Safety pillars |
 | **Aya** ([@ayaewais8-ux](https://github.com/ayaewais8-ux)) | Early-warning analysis |
 
 ---
