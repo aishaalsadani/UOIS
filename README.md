@@ -25,8 +25,9 @@
 | 📈 **Complaints Forecast** | **LightGBM** models forecast daily complaints per zone and category, with 80% confidence bands |
 | 🧪 **Decision Lab** | A 60-day simulator that answers "what if we fix one problem in one zone?" and ranks the 10 best interventions |
 | ⚠️ **Early Warning** | Sensor-first warnings (for example, a water pressure drop), confirmed by independent evidence before an alert is raised |
-| ✅ **Verification Engine** | Separates genuine physical faults (true alarms) from unconfirmed or debunked alerts (false alarms) |
+| ✅ **Verification Engine** | Checks complaints and alerts against sensor evidence using explicit rules (confirmed, false alarm, insufficient or conflicting evidence), plus a **Random Forest** model that predicts true vs false alarms (trained on synthetic data) |
 | 💰 **Cost of Delay Engine** | Turns open faults and losses into cost and risk per pillar, with repair-time scenarios and a 0–100 risk index |
+| 💬 **UOIS AI Assistant** | A chat assistant that opens zones and boards from typed commands (e.g. "Show Zone 3") |
 
 ## 🏗️ Architecture
 
@@ -96,10 +97,12 @@ This project was built by a team of trainees in the ACUD AI & Data Analysis trai
 
 | Member | Contribution |
 |---|---|
-| **Aisha Alsadani** ([@aishaalsadani](https://github.com/aishaalsadani)) | City Map, system integration (connecting the models, APIs and dashboards into one platform), and UI styling |
-| Moamen | BERT complaint classifier |
-| Ayat | Complaints forecasting and 60-day simulator |
-| Aya | Early-warning analysis |
+| **Aisha Alsadani** ([@aishaalsadani](https://github.com/aishaalsadani)) | City Map, UI styling, and the Government & Citizen Services and Environment pillars |
+| **Abdelrahman Gad** | UOIS AI Assistant, Citizen Portal with PII masking, Verification Engine (evidence analysis, decision rules and Random Forest model), and the Energy, Buildings & HVAC, Water and Waste pillars |
+| **Aisha & Abdelrahman (joint work)** | Executive Dashboard and system integration (connecting the models, APIs and dashboards into one platform) |
+| **Moamen** | BERT complaint classifier and Cost of Delay Engine |
+| **Ayat** | Complaints forecasting, 60-day simulator, and the Mobility & Traffic and Public Safety pillars |
+| **Aya** ([@ayaewais8-ux](https://github.com/ayaewais8-ux)) | Early-warning analysis |
 
 ---
 
